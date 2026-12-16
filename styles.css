@@ -37,6 +37,7 @@ header p {
     font-size: 1.1rem; 
     margin-top: 0; 
     flex-wrap: wrap;
+    margin-bottom: .5rem;
 }
 
 nav button {
